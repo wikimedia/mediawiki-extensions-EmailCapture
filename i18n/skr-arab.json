@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"emailcapture": "ای میل تصدیق",
+	"emailcapture-desc": "ای میل پتے پکڑو، اتے ورتݨ آلیاں کوں ای میل راہیں انہاں دی تصدیق کرݨ دی اجازت ݙیوو",
+	"emailcapture-failure": "تہاڈا ای میل پتہ '''کائنی''' تصدیق تھیا۔",
+	"emailcapture-invalid-code": "تصدیقی کوڈ درست کائنی۔",
+	"emailcapture-already-confirmed": "تہاڈا ای میل پتہ پہلاں ای تصدیق تھی ڳیا ہے۔",
+	"emailcapture-response-subject": "{{SITENAME}} ای میل پتہ دی تصدیق",
+	"emailcapture-response-body": "سلام!\n\n{{SITENAME}} کوں بہتر بݨاوݨ وچ مدد کرݨ وچ دلچسپی ظاہر کرݨ کیتے شکریہ۔\n\nمہربانی کرکے ہیٹھاں لنک تے کلک کرکے اپݨے ای میل پتے دی تصدیق کرݨ کیتے ہک لمحہ کڈھو:\n$1\n\nتساں اے وی ݙیکھ سڳدے او:\n$2\n\nتے ہیٹھاں تصدیقی کوڈ داخل کرو:\n$3\n\nاساں جلد رابطہ کریسوں جو تساں {{SITENAME}} کوں بہتر بݨاوݨ وچ کیویں مدد کر سڳدے او۔\n\nجے تساں اے درخواست شروع کائنی کیتی ہئی، تاں مہربانی کرکے ایں ای میل کوں نظر انداز کرو تے اساں تساکوں ٻیا کجھ کائنی بھیجسوں۔",
+	"emailcapture-success": "شکریہ!تہاڈا ای میل پتہ تصدیق تھی ڳیا ہے۔",
+	"emailcapture-instructions": "اپݨا ای میل پتہ تصدیق کرݨ کیتے، او کوڈ داخل کرو جیڑھا تساکوں ای میل کیتا ڳیا ہئی تے \"{{int:emailcapture-submit}}\" تے کلک کرو۔",
+	"emailcapture-verify": "تصدیقی کوڈ:",
+	"emailcapture-submit": "ای میل پتہ تصدیق کرو",
+	"apihelp-emailcapture-summary": "ای میل پتے پکڑو",
+	"apihelp-emailcapture-param-email": "پکڑݨ آلا ای میل پتہ",
+	"apihelp-emailcapture-param-info": "لاگ کرݨ کیتے ودھ ڄاݨکاری، عام طور تے JSON انکوڈ ساختی ڄاݨکاری"
+}
